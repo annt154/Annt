@@ -1709,6 +1709,10 @@ background-clip:text;-webkit-background-clip:text;color:transparent!important;-w
  #overlay .overlay-inner .article-index .article-index-title{font-size:19px!important}
 }
 
+/* Subtle emphasis for the Motion design entry. */
+#main #k1 .fish-img{filter:brightness(1.16)!important}
+#main #k1 .flabel{color:#fff2b0!important;-webkit-text-fill-color:#fff2b0}
+
 /* catalog.css */
 #overlay .blog-article{column-gap:clamp(28px,3.3vw,56px)}
 #overlay .article-body{padding-inline:8px}
@@ -2993,6 +2997,11 @@ body:has(#overlay.open) .shore-nav {visibility:hidden}
 /* Shift the complete collection/detail layout, including its header, to the right. */
 #overlay:has(.album-mode),#overlay:has(.article-mode){padding-left:9vw!important;padding-right:3vw!important}
 @media(max-width:750px){#overlay:has(.album-mode),#overlay:has(.article-mode){padding-left:18px!important;padding-right:10px!important}}
+
+/* Experience alongside education in About me. */
+#abt .cloud-facts .asia-bridge-entry{grid-column:1 / -1;display:grid;grid-template-columns:85px minmax(0,1fr);gap:10px;align-items:center;text-align:left}
+#abt .cloud-content .asia-bridge-logo{display:block;width:75px;height:58px;object-fit:contain;margin:auto}
+#abt .cloud-content .asia-bridge-entry p{margin:0;font-size:16px!important;line-height:1.3!important}
 
 /* project-pages.css */
 /* Case-study layer: existing fonts, skin and navigation, calmer content rhythm. */

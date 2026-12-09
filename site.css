@@ -1707,3 +1707,7 @@ background-clip:text;-webkit-background-clip:text;color:transparent!important;-w
  #overlay .overlay-inner .category-panel h3,#overlay .overlay-inner .article-rail .article-rail-title,
  #overlay .overlay-inner .article-index .article-index-title{font-size:19px!important}
 }
+
+/* Subtle emphasis for the Motion design entry. */
+#main #k1 .fish-img{filter:brightness(1.16)!important}
+#main #k1 .flabel{color:#fff2b0!important;-webkit-text-fill-color:#fff2b0}

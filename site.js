@@ -842,8 +842,9 @@ person.addEventListener('focus',showCloud);person.addEventListener('click',()=>{
 
 (()=>{
  const cloud=document.querySelector('.about-cloud');
- cloud.querySelector('.cloud-bio').textContent='Hi, I’m An, a junior motion designer drawn to cinema, animation and the little things we feel but cannot always explain. I turn memories and human emotions into moving images, and I’m exploring title sequence design.';
+ cloud.querySelector('.cloud-bio').textContent="Hi, I'm An, a junior motion designer based in Melbourne. I love cinema and animation, and most of my work explores human emotions through moving images. My goal is to specialise in title sequence design.";
  cloud.querySelector('.rmit-icon').outerHTML='<img class="rmit-logo" src="assets/works/rmit-logo.png?v=20261020-transparent" alt="RMIT University">';
+ cloud.querySelector('.cloud-facts > section:first-child').insertAdjacentHTML('beforeend','<div class="asia-bridge-entry"><img class="asia-bridge-logo" src="assets/works/asia-bridge-logo.png" alt="Asia Bridge"><p>Asia Bridge<br><span>Jan 2025 &ndash; Present</span></p></div>');
  cloud.insertAdjacentHTML('beforeend','<i class="cloud-doodle star" aria-hidden="true">✦</i><i class="cloud-doodle heart" aria-hidden="true">♡</i><i class="cloud-doodle swirl" aria-hidden="true">✧</i>');
  const originalOpen=openOverlay;let changing=false;
  window.openOverlay=async function(cat){

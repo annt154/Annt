@@ -504,3 +504,8 @@ body:has(#overlay.open) .shore-nav {visibility:hidden}
 /* Shift the complete collection/detail layout, including its header, to the right. */
 #overlay:has(.album-mode),#overlay:has(.article-mode){padding-left:9vw!important;padding-right:3vw!important}
 @media(max-width:750px){#overlay:has(.album-mode),#overlay:has(.article-mode){padding-left:18px!important;padding-right:10px!important}}
+
+/* Experience alongside education in About me. */
+#abt .cloud-facts .asia-bridge-entry{grid-column:1 / -1;display:grid;grid-template-columns:85px minmax(0,1fr);gap:10px;align-items:center;text-align:left}
+#abt .cloud-content .asia-bridge-logo{display:block;width:75px;height:58px;object-fit:contain;margin:auto}
+#abt .cloud-content .asia-bridge-entry p{margin:0;font-size:16px!important;line-height:1.3!important}
